@@ -1,0 +1,18 @@
+{
+  "name": "Foil Racing Simulator",
+  "short_name": "Foil Racing",
+  "description": "iQFOiL-Windsurf-Regatta im Browser – 40 Boote, echte Kurse, Vorfahrtsregeln.",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#06202b",
+  "theme_color": "#0b3a5c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
