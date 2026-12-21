@@ -19,3 +19,8 @@ Die Seite läuft über GitHub Pages. Nach dem ersten Öffnen funktioniert sie au
 - `manifest.webmanifest`, `sw.js`, `icon-*.png`, `apple-touch-icon.png` – damit es als App installierbar ist und offline läuft
 
 Physik und Werte sind vereinfachte Schätzwerte, keine Messdaten.
+
+## Swift-App (Mac, iPhone, iPad)
+
+Im Ordner `swift-app/` liegt ein Xcode-Projekt: eine echte Swift-App, in der das Spiel läuft.
+Anleitung: [`swift-app/ANLEITUNG.md`](swift-app/ANLEITUNG.md)
